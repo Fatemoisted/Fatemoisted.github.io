@@ -1,0 +1,39 @@
+{
+  "name": "Zijie Qiu",
+  "chineseName": "邱子杰",
+  "siteTitle": "Zijie Qiu (邱子杰)",
+  "siteDescription": "Ph.D. student at Tsinghua University and CSO at Nature Will. Research on foundation models for the physical world and AI for Science.",
+  "siteUrl": "https://fatemoisted.github.io",
+  "emailDisplay": "qiuzj26@mails.tsinghua.edu.cn",
+  "emailHref": "mailto:qiuzj26@mails.tsinghua.edu.cn",
+  "avatar": "assets/avatar.jpg",
+  "avatarAlt": "Zijie Qiu",
+  "tagline": "From understanding nature to acting within it.",
+  "links": [
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=T8_JIfkAAAAJ&hl=en"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Fatemoisted"
+    },
+    {
+      "label": "Nature Will",
+      "url": "https://www.naturewill.ai/"
+    },
+    {
+      "label": "Writing",
+      "url": "blog/"
+    },
+    {
+      "label": "CV",
+      "url": "assets/cv.pdf",
+      "external": true
+    }
+  ],
+  "bio": [
+    "I am a first-year Ph.D. student in the Department of Electronic Engineering at <a href=\"https://www.tsinghua.edu.cn/en/\" target=\"_blank\" rel=\"noopener\">Tsinghua University</a> (<a href=\"https://github.com/TsinghuaC3I\" target=\"_blank\" rel=\"noopener\">TsinghuaC3I</a>), advised by Prof. Bowen Zhou and Prof. Ning Ding. I also serve as Chief Scientific Officer (CSO) at <a href=\"https://www.naturewill.ai/\" target=\"_blank\" rel=\"noopener\">Nature Will</a>, where we build general foundation models for the physical world.",
+    "Previously, I received my B.S. in Artificial Intelligence from <a href=\"https://www.fudan.edu.cn/en/\" target=\"_blank\" rel=\"noopener\">Fudan University</a> (2022–2026), working closely with Prof. Siqi Sun on AI for Science—spanning <em>de novo</em> peptide sequencing, generative modeling for crystals and proteins, and self-evolving scientific agents."
+  ]
+}

@@ -1,0 +1,241 @@
+[
+  {
+    "id": "natura-1",
+    "title": "Natura-1: The Will to Act",
+    "authors": "Nature Will Team (Zijie Qiu, Foundation Model Lead & CSO)",
+    "venue": "Nature Will Technical Report (NW-TR-2026-001)",
+    "year": 2026,
+    "category": "physical-ai",
+    "categoryLabel": "Physical AI",
+    "selected": true,
+    "summary": "A 50B MoE foundation model pretrained on over 1M hours of egocentric human experience, unifying language, video, and dexterous action generation for 100ms real-world closed-loop control.",
+    "links": [
+      { "label": "Blog & Demos", "url": "https://www.naturewill.ai/blog/natura-1" },
+      { "label": "Tech Report", "url": "https://www.naturewill.ai/blog/natura-1/report" }
+    ],
+    "bibtex": "@techreport{naturewill2026natura1,\n  title={Natura-1: The Will to Act},\n  author={{Nature Will Team}},\n  institution={Nature Will},\n  number={NW-TR-2026-001},\n  year={2026},\n  url={https://www.naturewill.ai/blog/natura-1}\n}"
+  },
+  {
+    "id": "handson",
+    "title": "HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation",
+    "authors": "Tianwei Luo, Yiming He, Hongjin Wu, Ting Pan, Debin Ren, Haorui Guo, Junlin Yang, Yuxin Zuo, Zhehao Kou, Kaisen Yang, Zhuoqun Lai, Yi Ding, Jiale Yu, Yuchen Zhang, Zijie Qiu, Haozhan Li, Ning Ding",
+    "venue": "arXiv:2610.26765",
+    "year": 2026,
+    "category": "physical-ai",
+    "categoryLabel": "Physical AI",
+    "selected": true,
+    "summary": "A composable simulation platform and open benchmark for cross-embodiment dexterous manipulation across 66 tasks (Core-50 and Transfer-16) with 18,000 teleoperated demonstrations.",
+    "links": [
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2610.26765" },
+      { "label": "Project", "url": "https://llltttwww.github.io/HandsOn-website/" },
+      { "label": "Code", "url": "https://github.com/TsinghuaC3I/HandsOn" }
+    ],
+    "bibtex": "@article{luo2026handson,\n  title={HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation},\n  author={Luo, Tianwei and He, Yiming and Wu, Hongjin and Pan, Ting and Ren, Debin and Guo, Haorui and Yang, Junlin and Zuo, Yuxin and Kou, Zhehao and Yang, Kaisen and Lai, Zhuoqun and Ding, Yi and Yu, Jiale and Zhang, Yuchen and Qiu, Zijie and Li, Haozhan and Ding, Ning},\n  journal={arXiv preprint arXiv:2610.26765},\n  year={2026}\n}"
+  },
+  {
+    "id": "hint",
+    "title": "HiNT: Toward Robots That No Longer Need a Hint",
+    "authors": "Haozhan Li, Zhehao Kou, Zijie Qiu, Ning Ding",
+    "venue": "Nature Will Research Blog, 2026",
+    "year": 2026,
+    "category": "physical-ai",
+    "categoryLabel": "Physical AI",
+    "selected": true,
+    "summary": "Investigates real-world reinforcement learning for flow-based foundation models via human-in-the-loop guidance, Biased NFT, and 0/1 rewards for reliable long-horizon, fine-grained dexterous manipulation.",
+    "links": [
+      { "label": "Blog & Demos", "url": "https://www.naturewill.ai/blog/hint" }
+    ],
+    "bibtex": "@misc{li2026hint,\n  title={HiNT: Toward Robots That No Longer Need a Hint},\n  author={Li, Haozhan and Kou, Zhehao and Qiu, Zijie and Ding, Ning},\n  howpublished={Nature Will Research Blog},\n  year={2026},\n  url={https://www.naturewill.ai/blog/hint}\n}"
+  },
+  {
+    "id": "reflection-bio",
+    "title": "Reflection Pretraining Enables Token-Level Self-Correction in Biological Sequence Models",
+    "authors": "Xiang Zhang, Jiaqi Wei, Yuejin Yang, Zijie Qiu, Yuhan Chen, Zhiqiang Gao, Muhammad Abdul-Mageed, Laks V. S. Lakshmanan, Wanli Ouyang, Chenyu You, Siqi Sun",
+    "venue": "arXiv:2512.20954",
+    "year": 2025,
+    "category": "ai4s",
+    "categoryLabel": "AI for Science",
+    "selected": false,
+    "summary": "Introduces reflection pretraining with auxiliary reasoning tokens and synthetic error injection, enabling biological sequence models to perform token-level self-correction at inference time.",
+    "links": [
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2512.20954" }
+    ],
+    "bibtex": "@article{zhang2025reflection,\n  title={Reflection Pretraining Enables Token-Level Self-Correction in Biological Sequence Models},\n  author={Zhang, Xiang and Wei, Jiaqi and Yang, Yuejin and Qiu, Zijie and Chen, Yuhan and Gao, Zhiqiang and Abdul-Mageed, Muhammad and Lakshmanan, Laks V. S. and Ouyang, Wanli and You, Chenyu and Sun, Siqi},\n  journal={arXiv preprint arXiv:2512.20954},\n  year={2025}\n}"
+  },
+  {
+    "id": "omninovo",
+    "title": "Accurate De Novo Sequencing of the Modified Proteome with OmniNovo",
+    "authors": "Yuhan Chen, Shang Qu, Zhiqiang Gao, Yuejin Yang, Xiang Zhang, Sheng Xu, Xinjie Mao, Liujia Qian, Jiaqi Wei, Zijie Qiu, Chenyu You, Lei Bai, Ning Ding, Tiannan Guo, Bowen Zhou, Siqi Sun",
+    "venue": "arXiv:2512.12272",
+    "year": 2025,
+    "category": "ai4s",
+    "categoryLabel": "AI for Science",
+    "selected": false,
+    "summary": "Unified reference-free deep learning framework enabling joint de novo sequencing of both unmodified and post-translationally modified (PTM) peptides directly from tandem mass spectra.",
+    "links": [
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2512.12272" }
+    ],
+    "bibtex": "@article{chen2025omninovo,\n  title={Accurate de novo sequencing of the modified proteome with OmniNovo},\n  author={Chen, Yuhan and Qu, Shang and Gao, Zhiqiang and Yang, Yuejin and Zhang, Xiang and Xu, Sheng and Mao, Xinjie and Qian, Liujia and Wei, Jiaqi and Qiu, Zijie and others},\n  journal={arXiv preprint arXiv:2512.12272},\n  year={2025}\n}"
+  },
+  {
+    "id": "bidirectional-ar",
+    "title": "Bidirectional Representations Augmented Autoregressive Biological Sequence Generation",
+    "authors": "Xiang Zhang, Jiaqi Wei, Zijie Qiu, Sheng Xu, Zhi Jin, ZhiQiang Gao, Nanqing Dong, Siqi Sun",
+    "venue": "NeurIPS 2025",
+    "year": 2025,
+    "category": "ai4s",
+    "categoryLabel": "AI for Science",
+    "selected": false,
+    "summary": "Bridges autoregressive and non-autoregressive biological sequence modeling via dual decoders and cross-decoder attention, dynamically injecting global bidirectional representations during generation.",
+    "links": [
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2510.08169" },
+      { "label": "Code", "url": "https://github.com/BEAM-Labs/denovo" }
+    ],
+    "bibtex": "@inproceedings{zhang2025bidirectional,\n  title={Bidirectional Representations Augmented Autoregressive Biological Sequence Generation},\n  author={Zhang, Xiang and Wei, Jiaqi and Qiu, Zijie and Xu, Sheng and Jin, Zhi and Gao, ZhiQiang and Dong, Nanqing and Sun, Siqi},\n  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},\n  volume={38},\n  pages={51645--51672},\n  year={2025}\n}"
+  },
+  {
+    "id": "alignrag",
+    "title": "Retrieval is Not Enough: Enhancing RAG Reasoning through Test-Time Critique and Optimization",
+    "authors": "Jiaqi Wei, Hao Zhou, Xiang Zhang, Di Zhang, Zijie Qiu, Wei Wei, Jinzhe Li, Wanli Ouyang, Siqi Sun",
+    "venue": "NeurIPS 2025",
+    "year": 2025,
+    "category": "general-ai",
+    "categoryLabel": "General AI",
+    "selected": false,
+    "summary": "Formulates reasoning misalignment in retrieval-augmented generation and introduces AlignRAG, an iterative test-time critique and optimization framework for evidence-faithful reasoning.",
+    "links": [
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2504.14858" }
+    ],
+    "bibtex": "@inproceedings{wei2025retrieval,\n  title={Retrieval is Not Enough: Enhancing RAG through Test-Time Critique and Optimization},\n  author={Wei, Jiaqi and Zhou, Hao and Zhang, Xiang and Zhang, Di and Qiu, Zijie and Wei, Wei and Li, Jinzhe and Ouyang, Wanli and Sun, Siqi},\n  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},\n  volume={38},\n  pages={21484--21520},\n  year={2025}\n}"
+  },
+  {
+    "id": "rlg-diffusion",
+    "title": "Inference-Time Alignment Control for Diffusion Models with Reinforcement Learning Guidance",
+    "authors": "Luozhijie Jin, Zijie Qiu, Jie Liu, Zijie Diao, Lifeng Qiao, Ning Ding, Alex Lamb, Xipeng Qiu",
+    "venue": "arXiv:2508.21016",
+    "year": 2025,
+    "category": "general-ai",
+    "categoryLabel": "General AI",
+    "selected": false,
+    "summary": "Reinterprets RL fine-tuning for diffusion and flow-matching models via stochastic differential equations and implicit reward conditioning, enabling dynamic inference-time alignment control.",
+    "links": [
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2508.21016" }
+    ],
+    "bibtex": "@article{jin2025inference,\n  title={Inference-Time Alignment Control for Diffusion Models with Reinforcement Learning Guidance},\n  author={Jin, Luozhijie and Qiu, Zijie and Liu, Jie and Diao, Zijie and Qiao, Lifeng and Ding, Ning and Lamb, Alex and Qiu, Xipeng},\n  journal={arXiv preprint arXiv:2508.21016},\n  year={2025}\n}"
+  },
+  {
+    "id": "agentic-science-survey",
+    "title": "From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery",
+    "authors": "Jiaqi Wei, Yuejin Yang, Xiang Zhang, Yuhan Chen, Xiang Zhuang, Zhangyang Gao, Dongzhan Zhou, Guangshuai Wang, Zhiqiang Gao, Juntai Cao, Zijie Qiu, ..., Siqi Sun, Lei Bai, Bowen Zhou",
+    "venue": "arXiv:2508.14111",
+    "year": 2025,
+    "category": "ai4s",
+    "categoryLabel": "AI for Science",
+    "selected": false,
+    "summary": "A comprehensive survey positioning Agentic Science as the next stage of AI for Science, mapping autonomous hypothesis generation, experimentation, and closed-loop scientific discovery.",
+    "links": [
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2508.14111" }
+    ],
+    "bibtex": "@article{wei2025agentic,\n  title={From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery},\n  author={Wei, Jiaqi and Yang, Yuejin and Zhang, Xiang and Chen, Yuhan and Zhuang, Xiang and Gao, Zhangyang and Zhou, Dongzhan and Wang, Guangshuai and Gao, Zhiqiang and Cao, Juntai and Qiu, Zijie and others},\n  journal={arXiv preprint arXiv:2508.14111},\n  year={2025}\n}"
+  },
+  {
+    "id": "curriculum-bio",
+    "title": "Curriculum Learning for Biological Sequence Prediction: The Case of De Novo Peptide Sequencing",
+    "authors": "Xiang Zhang*, Jiaqi Wei*, Zijie Qiu*, Sheng Xu, Nanqing Dong, Zhiqiang Gao, Siqi Sun",
+    "venue": "ICML 2025 · Co-first Author",
+    "year": 2025,
+    "category": "ai4s",
+    "categoryLabel": "AI for Science",
+    "selected": false,
+    "summary": "Studies curriculum training strategies for non-autoregressive biological sequence predictors, improving convergence and generalization on tandem mass spectrometry peptide sequencing.",
+    "links": [
+      { "label": "PMLR", "url": "https://proceedings.mlr.press/v267/zhang25cc.html" },
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2506.13485" }
+    ],
+    "bibtex": "@inproceedings{zhang2025curriculum,\n  title={Curriculum Learning for Biological Sequence Prediction: The Case of De Novo Peptide Sequencing},\n  author={Zhang, Xiang and Wei, Jiaqi and Qiu, Zijie and Xu, Sheng and Dong, Nanqing and Gao, Zhiqiang and Sun, Siqi},\n  booktitle={Proceedings of the 42nd International Conference on Machine Learning (ICML)},\n  volume={267},\n  pages={76289--76307},\n  year={2025}\n}"
+  },
+  {
+    "id": "origene",
+    "title": "OriGene: A Self-Evolving Virtual Disease Biologist Automating Therapeutic Target Discovery",
+    "authors": "Zhongyue Zhang*, Zijie Qiu*, Yingcheng Wu, Shuya Li, Dingyan Wang, Yong Liu, Zhuomin Zhou, Yusong Hu, Yuhan Chen, Duo An, ..., Lei Bai, Qiang Gao, Siqi Sun, Shuangjia Zheng",
+    "venue": "bioRxiv 2025 · Co-first Author",
+    "year": 2025,
+    "category": "ai4s",
+    "categoryLabel": "AI for Science",
+    "selected": true,
+    "summary": "A self-evolving multi-agent system reasoning across genomics, clinical records, literature, and pharmacology to autonomously nominate and validate novel therapeutic targets.",
+    "links": [
+      { "label": "Project", "url": "https://gentel-lab.github.io/OriGene-Homepage/" },
+      { "label": "bioRxiv", "url": "https://doi.org/10.1101/2025.06.03.657658" },
+      { "label": "Code", "url": "https://github.com/GENTEL-lab/OriGene" },
+      { "label": "MCP Toolkit", "url": "https://github.com/GENTEL-lab/OrigeneMCP" }
+    ],
+    "bibtex": "@article{zhang2025origene,\n  title={OriGene: A Self-Evolving Virtual Disease Biologist Automating Therapeutic Target Discovery},\n  author={Zhang, Zhongyue and Qiu, Zijie and Wu, Yingcheng and Li, Shuya and Wang, Dingyan and others},\n  journal={bioRxiv},\n  year={2025},\n  doi={10.1101/2025.06.03.657658}\n}"
+  },
+  {
+    "id": "ranknovo",
+    "title": "Universal Biological Sequence Reranking for Improved De Novo Peptide Sequencing",
+    "authors": "Zijie Qiu, Jiaqi Wei, Xiang Zhang, Sheng Xu, Kai Zou, Zhi Jin, Zhiqiang Gao, Nanqing Dong, Siqi Sun",
+    "venue": "ICML 2025 · First Author",
+    "year": 2025,
+    "category": "ai4s",
+    "categoryLabel": "AI for Science",
+    "selected": true,
+    "summary": "Introduces RankNovo, a list-wise axial-attention reranking framework over multiple sequence alignments that combines complementary de novo sequencing models with mass-deviation guidance.",
+    "links": [
+      { "label": "PMLR", "url": "https://proceedings.mlr.press/v267/qiu25i.html" },
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2505.17552" },
+      { "label": "Code", "url": "https://github.com/BEAM-Labs/denovo" }
+    ],
+    "bibtex": "@inproceedings{qiu2025ranknovo,\n  title={Universal Biological Sequence Reranking for Improved De Novo Peptide Sequencing},\n  author={Qiu, Zijie and Wei, Jiaqi and Zhang, Xiang and Xu, Sheng and Zou, Kai and Jin, Zhi and Gao, Zhiqiang and Dong, Nanqing and Sun, Siqi},\n  booktitle={International Conference on Machine Learning (ICML)},\n  year={2025}\n}"
+  },
+  {
+    "id": "vqcrystal",
+    "title": "Massive Discovery of Crystal Structures Across Dimensionalities by Leveraging Vector Quantization",
+    "authors": "Zijie Qiu, Luozhijie Jin, Zijian Du, Hongyu Chen, Guangyu Mao, Yan Cen, Siqi Sun, Yongfeng Mei, Hao Zhang",
+    "venue": "npj Computational Materials, 2025 · First Author",
+    "year": 2025,
+    "category": "ai4s",
+    "categoryLabel": "AI for Science",
+    "selected": true,
+    "summary": "Introduces VQCrystal, a hierarchical vector-quantized variational autoencoder framework for discrete-space crystal generation and inverse design of stable 3D and 2D materials.",
+    "links": [
+      { "label": "Journal", "url": "https://doi.org/10.1038/s41524-025-01613-6" },
+      { "label": "arXiv", "url": "https://arxiv.org/abs/2409.06191" },
+      { "label": "Code", "url": "https://github.com/Fatemoisted/VQCrystal" }
+    ],
+    "bibtex": "@article{qiu2025vqcrystal,\n  title={Massive discovery of crystal structures across dimensionalities by leveraging vector quantization},\n  author={Qiu, Zijie and Jin, Luozhijie and Du, Zijian and Chen, Hongyu and Mao, Guangyu and Cen, Yan and Sun, Siqi and Mei, Yongfeng and Zhang, Hao},\n  journal={npj Computational Materials},\n  volume={11},\n  number={1},\n  pages={184},\n  year={2025},\n  doi={10.1038/s41524-025-01613-6}\n}"
+  },
+  {
+    "id": "primenovo",
+    "title": "π-PrimeNovo: An Accurate and Efficient Non-Autoregressive Deep Learning Model for De Novo Peptide Sequencing",
+    "authors": "Xiang Zhang, Tianze Ling, Zhi Jin, Sheng Xu, Zhiqiang Gao, Boyan Sun, Zijie Qiu, Jiaqi Wei, Nanqing Dong, ..., Wanli Ouyang, Cheng Chang, Siqi Sun",
+    "venue": "Nature Communications, 2025",
+    "year": 2025,
+    "category": "ai4s",
+    "categoryLabel": "AI for Science",
+    "selected": true,
+    "summary": "A non-autoregressive Transformer architecture with precise mass control that achieves high-accuracy de novo peptide sequencing at an order-of-magnitude speedup over autoregressive baselines.",
+    "links": [
+      { "label": "Nature Comm.", "url": "https://doi.org/10.1038/s41467-024-55021-3" },
+      { "label": "Code", "url": "https://github.com/PHOENIXcenter/pi-PrimeNovo" }
+    ],
+    "bibtex": "@article{zhang2025primenovo,\n  title={$\\pi$-PrimeNovo: an accurate and efficient non-autoregressive deep learning model for de novo peptide sequencing},\n  author={Zhang, Xiang and Ling, Tianze and Jin, Zhi and Xu, Sheng and Gao, Zhiqiang and Sun, Boyan and Qiu, Zijie and others},\n  journal={Nature Communications},\n  volume={16},\n  pages={267},\n  year={2025},\n  doi={10.1038/s41467-024-55021-3}\n}"
+  },
+  {
+    "id": "rtm-align",
+    "title": "RTM-align: An Improved RNA Alignment Tool with Enhanced Short Sequence Performance via Post-Standardization and Fragment Alignment",
+    "authors": "Zijie Qiu, Sheng Xu, Junkang Wei, Tao Shen, Siqi Sun",
+    "venue": "bioRxiv / DCDS-B, 2024 · First Author",
+    "year": 2024,
+    "category": "ai4s",
+    "categoryLabel": "AI for Science",
+    "selected": false,
+    "summary": "Sequence-independent 3D RNA structural alignment improving sensitivity on short RNA sequences via post-standardization and fragment-level matching.",
+    "links": [
+      { "label": "bioRxiv", "url": "https://doi.org/10.1101/2024.05.27.595311" },
+      { "label": "Code", "url": "https://github.com/BEAM-Labs/RTM-align" }
+    ],
+    "bibtex": "@article{qiu2024rtmalign,\n  title={RTM-align: an improved RNA alignment tool with enhanced short sequence performance via post-standardization and fragment alignment},\n  author={Qiu, Zijie and Xu, Sheng and Wei, Junkang and Shen, Tao and Sun, Siqi},\n  journal={bioRxiv},\n  year={2024},\n  doi={10.1101/2024.05.27.595311}\n}"
+  }
+]

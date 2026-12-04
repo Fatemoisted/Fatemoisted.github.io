@@ -1,0 +1,49 @@
+[
+  {
+    "period": "2026.01 — Present",
+    "current": true,
+    "org": "Nature Will",
+    "orgZh": "自然意志",
+    "orgUrl": "https://www.naturewill.ai/",
+    "logo": "assets/logos/naturewill.png",
+    "logoFullBleed": true,
+    "role": "Chief Scientific Officer (CSO) & Foundation Model Lead",
+    "location": "Beijing",
+    "summary": ""
+  },
+  {
+    "period": "2025.06 — 2025.12",
+    "current": false,
+    "org": "IntelliGen AI",
+    "orgZh": "探序秩元",
+    "logo": "assets/logos/intelligen.png",
+    "logoFullBleed": false,
+    "role": "AI for Drug Discovery Research Intern",
+    "location": "Shanghai",
+    "summary": "Conducted research on MSA-free single-sequence protein structure prediction via generative and flow-matching fine-tuning methods, aligned with my NSFC Youth Student Basic Research Project."
+  },
+  {
+    "period": "2023.07 — 2025.06",
+    "current": false,
+    "org": "Shanghai Artificial Intelligence Laboratory",
+    "orgZh": "上海人工智能实验室 · 临港实验室",
+    "orgUrl": "https://www.shlab.org.cn/",
+    "logo": "assets/logos/shlab.png",
+    "logoFullBleed": false,
+    "role": "AI for Science Research Intern & Agent Team Lead",
+    "location": "Shanghai",
+    "summary": "Contributed to π-PrimeNovo (Nature Communications) and led MS/MS de novo peptide sequencing & RNA alignment works (RankNovo, curriculum learning, bidirectional-augmented generation, RTM-align). Led the Agent Team on OriGene (joint with Lingang Laboratory), integrating 500+ bioinformatics MCP tools for automated therapeutic target discovery."
+  },
+  {
+    "period": "2024.11 — 2025.02",
+    "current": false,
+    "org": "China International Capital Corporation (CICC)",
+    "orgZh": "中金公司",
+    "orgUrl": "https://www.cicc.com/",
+    "logo": "assets/logos/cicc.png",
+    "logoFullBleed": false,
+    "role": "AI Venture Capital Intern",
+    "location": "Shanghai",
+    "summary": "Focused on foundation models, LLM infrastructure, and AI for Science; contributed end-to-end technical diligence for early-stage AI investments and authored 2024 industry landscape maps across LLM middleware and AI4S."
+  }
+]

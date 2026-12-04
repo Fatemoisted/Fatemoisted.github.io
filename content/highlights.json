@@ -1,0 +1,46 @@
+[
+  {
+    "id": "natura-1",
+    "badge": "Nature Will · Blog",
+    "title": "Natura-1: The Will to Act",
+    "subtitle": "50B MoE foundation model for the physical world—following open language instructions zero-shot with 20-DoF dexterous hands.",
+    "url": "https://www.naturewill.ai/blog/natura-1",
+    "linkLabel": "Read blog",
+    "poster": "assets/posters/natura-1.jpg",
+    "video": "https://media.naturewill.com/research-blog/media/v043-1ff080a7/20261012T210313Z-089ca3c35ad7/mp4/high.mp4",
+    "meta": "2026 · Foundation Model"
+  },
+  {
+    "id": "hint",
+    "badge": "Nature Will · Blog",
+    "title": "HiNT: Real-World RL for Manipulation",
+    "subtitle": "Toward robots that no longer need a hint—combining human-in-the-loop, Biased NFT, and 0/1 rewards for reliable long-horizon dexterity.",
+    "url": "https://www.naturewill.ai/blog/hint",
+    "linkLabel": "Read blog",
+    "poster": "assets/posters/hint.jpg",
+    "video": "https://media.naturewill.com/research-blog/hint/overview.mp4",
+    "meta": "2026 · Real-World RL"
+  },
+  {
+    "id": "handson",
+    "badge": "Benchmark · Open Source",
+    "title": "HandsOn: Dexterous Manipulation",
+    "subtitle": "Composable simulation platform and open benchmark spanning 66 manipulation tasks and 18,000 teleoperated demonstrations.",
+    "url": "https://llltttwww.github.io/HandsOn-website/",
+    "linkLabel": "Project page",
+    "poster": "assets/posters/handson.jpg",
+    "video": "https://llltttwww.github.io/HandsOn-website/assets/overview.mp4",
+    "meta": "2026 · arXiv:2610.26765"
+  },
+  {
+    "id": "origene",
+    "badge": "AI for Science · Agent",
+    "title": "OriGene: Virtual Disease Biologist",
+    "subtitle": "Self-evolving multi-agent system automating mechanism-grounded therapeutic target discovery across multi-modal biomedical evidence.",
+    "url": "https://gentel-lab.github.io/OriGene-Homepage/",
+    "linkLabel": "Project page",
+    "poster": "assets/posters/origene.jpg",
+    "video": "https://gentel-lab.github.io/OriGene-Homepage/carousel/origene-demo.mp4",
+    "meta": "2025 · Co-first Author"
+  }
+]

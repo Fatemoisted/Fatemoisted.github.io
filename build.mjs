@@ -230,7 +230,38 @@ function renderHeader({ rootPrefix, navItems, profile, dark = false }) {
   </header>`;
 }
 
-function renderShell({ title, description, rootPrefix, navItems, bodyHtml, darkHeader = false, katex = false, profile }) {
+function canonicalUrl(profile, pagePath = '/') {
+  const base = profile.siteUrl.replace(/\/$/, '');
+  const clean = pagePath.startsWith('/') ? pagePath : `/${pagePath}`;
+  return `${base}${clean}`;
+}
+
+function serializeJsonLd(data) {
+  return JSON.stringify(data).replace(/</g, '\\u003c');
+}
+
+function renderShell({
+  title,
+  description,
+  rootPrefix,
+  navItems,
+  bodyHtml,
+  darkHeader = false,
+  katex = false,
+  profile,
+  pagePath = '/',
+  ogType = 'website',
+  ogImage = null,
+  jsonLd = null,
+}) {
+  const canonical = canonicalUrl(profile, pagePath);
+  const imageUrl = ogImage || canonicalUrl(profile, `/${profile.avatar.replace(/^\//, '')}`);
+  const verificationMeta = profile.googleSiteVerification
+    ? `\n  <meta name="google-site-verification" content="${escapeHtml(profile.googleSiteVerification)}" />`
+    : '';
+  const jsonLdScript = jsonLd
+    ? `\n  <script type="application/ld+json">${serializeJsonLd(jsonLd)}</script>`
+    : '';
   const katexHead = katex
     ? `
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
@@ -246,11 +277,24 @@ function renderShell({ title, description, rootPrefix, navItems, bodyHtml, darkH
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}" />
+  <meta name="author" content="${escapeHtml(profile.name)} (${escapeHtml(profile.chineseName)})" />
+  <link rel="canonical" href="${escapeHtml(canonical)}" />${verificationMeta}
+  <meta property="og:type" content="${escapeHtml(ogType)}" />
+  <meta property="og:site_name" content="${escapeHtml(profile.name)} (${escapeHtml(profile.chineseName)})" />
+  <meta property="og:title" content="${escapeHtml(title)}" />
+  <meta property="og:description" content="${escapeHtml(description)}" />
+  <meta property="og:url" content="${escapeHtml(canonical)}" />
+  <meta property="og:image" content="${escapeHtml(imageUrl)}" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="${escapeHtml(title)}" />
+  <meta name="twitter:description" content="${escapeHtml(description)}" />
+  <meta name="twitter:image" content="${escapeHtml(imageUrl)}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,60&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="${rootPrefix}assets/styles.css" />
-  <link rel="alternate" type="application/rss+xml" title="${escapeHtml(profile.name)} — Writing" href="${rootPrefix}rss.xml" />${katexHead}
+  <link rel="alternate" type="application/rss+xml" title="${escapeHtml(profile.name)} — Writing" href="${rootPrefix}rss.xml" />${katexHead}${jsonLdScript}
 </head>
 <body>
 ${darkHeader ? '' : renderHeader({ rootPrefix, navItems, profile, dark: false })}
@@ -527,6 +571,65 @@ ${newsHtml}
     </section>
   </main>`;
 
+  const siteBase = profile.siteUrl.replace(/\/$/, '');
+  const homeJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Person',
+        '@id': `${siteBase}/#person`,
+        name: profile.name,
+        alternateName: [profile.chineseName, 'Fatemoisted'],
+        url: `${siteBase}/`,
+        image: `${siteBase}/${profile.avatar.replace(/^\//, '')}`,
+        email: profile.emailHref,
+        jobTitle: 'Ph.D. Student & Chief Scientific Officer (CSO)',
+        description: profile.siteDescription,
+        affiliation: [
+          {
+            '@type': 'Organization',
+            name: 'Tsinghua University',
+            department: 'Department of Electronic Engineering (TsinghuaC3I)',
+            url: 'https://www.tsinghua.edu.cn/en/',
+          },
+          {
+            '@type': 'Organization',
+            name: 'Nature Will',
+            url: 'https://www.naturewill.ai/',
+          },
+        ],
+        alumniOf: {
+          '@type': 'CollegeOrUniversity',
+          name: 'Fudan University',
+          url: 'https://www.fudan.edu.cn/en/',
+        },
+        knowsAbout: [
+          'Physical AI',
+          'Foundation Models',
+          'Embodied Intelligence',
+          'Reinforcement Learning',
+          'AI for Science',
+          'De Novo Peptide Sequencing',
+          'Protein Structure Prediction',
+          'Scientific Agents',
+        ],
+        sameAs: [
+          'https://scholar.google.com/citations?user=T8_JIfkAAAAJ',
+          'https://github.com/Fatemoisted',
+          'https://www.naturewill.ai/',
+        ],
+      },
+      {
+        '@type': 'WebSite',
+        '@id': `${siteBase}/#website`,
+        url: `${siteBase}/`,
+        name: `${profile.name} (${profile.chineseName})`,
+        description: profile.siteDescription,
+        author: { '@id': `${siteBase}/#person` },
+      },
+    ],
+  };
+
   return renderShell({
     title: profile.siteTitle,
     description: profile.siteDescription,
@@ -541,6 +644,9 @@ ${newsHtml}
     ],
     bodyHtml,
     profile,
+    pagePath: '/',
+    ogType: 'profile',
+    jsonLd: homeJsonLd,
   });
 }
 
@@ -614,13 +720,15 @@ ${itemsHtml}
   </main>`;
 
   return renderShell({
-    title: `Writing — ${profile.name}`,
-    description: `Essays and research notes by ${profile.name}.`,
+    title: `Writing — ${profile.name} (${profile.chineseName})`,
+    description: `Essays and research notes by ${profile.name} (${profile.chineseName}).`,
     rootPrefix: '../',
     navItems,
     bodyHtml,
     darkHeader: true,
     profile,
+    pagePath: '/blog/',
+    ogType: 'website',
   });
 }
 
@@ -689,6 +797,22 @@ ${post.html}
     </div>
   </main>`;
 
+  const siteBase = profile.siteUrl.replace(/\/$/, '');
+  const postJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: post.title,
+    description: post.summary || profile.siteDescription,
+    datePublished: post.date,
+    url: `${siteBase}/blog/${post.slug}/`,
+    author: {
+      '@type': 'Person',
+      '@id': `${siteBase}/#person`,
+      name: profile.name,
+      url: `${siteBase}/`,
+    },
+  };
+
   return renderShell({
     title: `${post.title} — ${profile.name}`,
     description: post.summary || profile.siteDescription,
@@ -698,7 +822,48 @@ ${post.html}
     darkHeader: true,
     katex: post.hasMath,
     profile,
+    pagePath: `/blog/${post.slug}/`,
+    ogType: 'article',
+    jsonLd: postJsonLd,
   });
+}
+
+function renderRobots(profile) {
+  const base = profile.siteUrl.replace(/\/$/, '');
+  return `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`;
+}
+
+function renderSitemap(profile, posts) {
+  const base = profile.siteUrl.replace(/\/$/, '');
+  const today = new Date().toISOString().slice(0, 10);
+  const urls = [
+    { loc: `${base}/`, lastmod: today, changefreq: 'weekly', priority: '1.0' },
+    { loc: `${base}/assets/cv.pdf`, lastmod: today, changefreq: 'monthly', priority: '0.8' },
+    { loc: `${base}/blog/`, lastmod: today, changefreq: 'weekly', priority: '0.7' },
+    ...posts.map((p) => ({
+      loc: `${base}/blog/${encodeURIComponent(p.slug)}/`,
+      lastmod: p.date || today,
+      changefreq: 'monthly',
+      priority: '0.8',
+    })),
+  ];
+
+  const entries = urls
+    .map(
+      (u) => `  <url>
+    <loc>${escapeHtml(u.loc)}</loc>
+    <lastmod>${escapeHtml(u.lastmod)}</lastmod>
+    <changefreq>${u.changefreq}</changefreq>
+    <priority>${u.priority}</priority>
+  </url>`
+    )
+    .join('\n');
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${entries}
+</urlset>
+`;
 }
 
 function renderRss(profile, posts) {
@@ -753,6 +918,8 @@ function build() {
   copyDir(ASSETS_DIR, path.join(DIST_DIR, 'assets'));
 
   fs.writeFileSync(path.join(DIST_DIR, '.nojekyll'), '');
+  fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), renderRobots(profile));
+  fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), renderSitemap(profile, posts));
   fs.writeFileSync(path.join(DIST_DIR, 'index.html'), renderHome(profile, highlights, publications, experience, news, posts));
   fs.writeFileSync(path.join(DIST_DIR, 'blog', 'index.html'), renderBlogIndex(profile, posts));
   fs.writeFileSync(path.join(DIST_DIR, 'rss.xml'), renderRss(profile, posts));
